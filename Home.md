@@ -39,4 +39,10 @@ As part of Mert's mentorship program with Dr. Francisco, this repository serves 
 | RQ14 | Mid-Term |
 | RQ15 | Long-Term |
     
+## Tech stack
 
+- React (Testing framework? Jest)
+- Java for the backend / JUnit
+- MongoDB (maybe)
+- Github / Github actions
+- Typescript / Javascript
