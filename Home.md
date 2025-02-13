@@ -46,3 +46,7 @@ As part of Mert's mentorship program with Dr. Francisco, this repository serves 
 - MongoDB (maybe)
 - Github / Github actions
 - Typescript / Javascript
+
+## TODO:
+
+- Create an architecture diagram for the system.
