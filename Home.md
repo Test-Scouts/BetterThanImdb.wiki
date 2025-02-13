@@ -4,7 +4,7 @@ As part of Mert's mentorship program with Dr. Francisco, this repository serves 
 ## Requirements
 
 1. The system shall show movies and ratings.
-    - [ ] [#1 Show Movies in Main Screen](https://github.com/Test-Scouts/BetterThanImdb/issues/1)
+    - [#1 Show Movies in Main Screen](https://github.com/Test-Scouts/BetterThanImdb/issues/1)
 2. The system shall allow selecting genres.
 3. The system shall show and plot reviews for those movies over years.
 4. The system shall have an appealing and modern UI.
