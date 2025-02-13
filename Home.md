@@ -1,4 +1,4 @@
-# BetterThanImdb
+# The Project: BetterThanImdb
 As part of Mert's mentorship program with Dr. Francisco, this repository serves both as a playground and one of the deliverables.
 
 ## Requirements
