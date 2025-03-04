@@ -7,6 +7,7 @@ As part of Mert's mentorship program with Dr. Francisco, this repository serves 
     - [#1 Show Movies in Main Screen](https://github.com/Test-Scouts/BetterThanImdb/issues/1)
 2. The system shall show and plot reviews for those movies over years.
 3. The system shall have an appealing and modern UI.
+    - [#3 Implement Modern UI](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
 4. The system shall recommend great movives.
 5. The system shall recommend quickly enough so that user is not bored.
 6. The system shall show user famous quotes from the movie.
@@ -15,6 +16,7 @@ As part of Mert's mentorship program with Dr. Francisco, this repository serves 
 9. The system shall have a dynamic UI.
 10. The system shall tell user of interesting and upcoming movies.
 11. The system shall greet any users i.e. "Hey Gorgeous!".
+    - [#3 Implement Modern UI](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
 12. The system shall show gossips & news about movies.
 13. The system shall support all languages.
 14. The system shall play the trailors for the movie.
