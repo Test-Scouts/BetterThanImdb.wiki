@@ -19,7 +19,7 @@ As part of Mert's mentorship program with Dr. Francisco, this repository serves 
     - [#3 Implement Modern User Interface](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
 10. The system shall tell user of interesting and upcoming movies.
 11. The system shall greet any users i.e. "Hey Gorgeous!".
-    - [#3 Implement Modern User Interface](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
+    - [#6 Implement greeting page](https://github.com/Test-Scouts/BetterThanImdb/issues/6)
 12. The system shall show gossips & news about movies.
 13. The system shall support all languages.
 14. The system shall play the trailors for the movie.
