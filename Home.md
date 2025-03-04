@@ -8,18 +8,18 @@ As part of Mert's mentorship program with Dr. Francisco, this repository serves 
 2. The system shall show and plot reviews for those movies over years.
     - [#5 Show and Plot Reviews](https://github.com/Test-Scouts/BetterThanImdb/issues/5)
 3. The system shall have an appealing and modern UI.
-    - [#3 Implement Modern UI](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
+    - [#3 Implement Modern User Interface](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
 4. The system shall recommend great movives.
 5. The system shall recommend quickly enough so that user is not bored.
 6. The system shall show user famous quotes from the movie.
 7. The system shall show on which platform one can watch the movies.
-    - [#4 Streaming Platform Logo](https://github.com/Test-Scouts/BetterThanImdb/issues/4)
+    - [#4 Retrieve and display streaming platform](https://github.com/Test-Scouts/BetterThanImdb/issues/4)
 8. The system shall show pages with interesting fact about the movie.
 9. The system shall have a dynamic UI.
-    - [#3 Implement Modern UI](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
+    - [#3 Implement Modern User Interface](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
 10. The system shall tell user of interesting and upcoming movies.
 11. The system shall greet any users i.e. "Hey Gorgeous!".
-    - [#3 Implement Modern UI](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
+    - [#3 Implement Modern User Interface](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
 12. The system shall show gossips & news about movies.
 13. The system shall support all languages.
 14. The system shall play the trailors for the movie.
