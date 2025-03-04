@@ -15,6 +15,7 @@ As part of Mert's mentorship program with Dr. Francisco, this repository serves 
     - [#4 Streaming Platform Logo](https://github.com/Test-Scouts/BetterThanImdb/issues/4)
 8. The system shall show pages with interesting fact about the movie.
 9. The system shall have a dynamic UI.
+    - [#3 Implement Modern UI](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
 10. The system shall tell user of interesting and upcoming movies.
 11. The system shall greet any users i.e. "Hey Gorgeous!".
     - [#3 Implement Modern UI](https://github.com/Test-Scouts/BetterThanImdb/issues/3)
