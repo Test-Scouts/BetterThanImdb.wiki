@@ -12,6 +12,7 @@ As part of Mert's mentorship program with Dr. Francisco, this repository serves 
 5. The system shall recommend quickly enough so that user is not bored.
 6. The system shall show user famous quotes from the movie.
 7. The system shall show on which platform one can watch the movies.
+    - [#4 Streaming Platform Logo](https://github.com/Test-Scouts/BetterThanImdb/issues/4)
 8. The system shall show pages with interesting fact about the movie.
 9. The system shall have a dynamic UI.
 10. The system shall tell user of interesting and upcoming movies.
