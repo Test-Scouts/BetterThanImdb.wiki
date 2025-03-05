@@ -18,6 +18,7 @@ As part of Mert's mentorship program with Dr. Francisco, this repository serves 
 8. The system shall show pages with interesting fact about the movie.
     - [#8 Show Fun Facts](https://github.com/Test-Scouts/BetterThanImdb/issues/8)
 9. The system shall tell user of interesting and upcoming movies.
+    - [#9 Show Upcoming Movies](https://github.com/Test-Scouts/BetterThanImdb/issues/9)
 10. The system shall greet any users i.e. "Hey Gorgeous!".
     - [#6 Implement greeting page](https://github.com/Test-Scouts/BetterThanImdb/issues/6)
 11. The system shall show gossips & news about movies.
