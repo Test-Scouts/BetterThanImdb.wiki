@@ -23,6 +23,7 @@ As part of Mert's mentorship program with Dr. Francisco, this repository serves 
     - [#6 Implement greeting page](https://github.com/Test-Scouts/BetterThanImdb/issues/6)
 11. The system shall show gossips & news about movies.
 12. The system shall support all languages.
+    - [#10 Implement language support](https://github.com/Test-Scouts/BetterThanImdb/issues/10)
 13. The system shall play the trailors for the movie.
 
 ## Priority Levels of the Requirements
